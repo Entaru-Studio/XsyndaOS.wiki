@@ -8,11 +8,11 @@
 
 `reboot [time] - перезапуск [через секунд]`
 
-`hardreboot - перезапуск с доступом в консоль CC: Tweaked`
-
 `fs create path - создать файл по пути`
 
 `fs open path - открыть файл по пути`
+
+`fs set path data - установить значение файлу, не открывая его в редакторе`
 
 `fs copy path newPath - скопировать файл/директорию с пути в путь`
 
@@ -36,8 +36,14 @@
 
 `for startNumber endNumber command - повторить команду количество раз`
 
-`run path [, args...] - запустить скрипт XScript (.xs) или приложение`
+`runApp appName - название приложения`
+
+`runLuaX path - запустить скрипт LuaX`
 
 `print text... - вывести текст в консоль`
 
 `wins? symbol - получить позицию символа`
+
+`logout - выйти из пользователя`
+
+`clear - очищает терминал`
